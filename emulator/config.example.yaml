@@ -1,0 +1,31 @@
+base_url: "http://localhost:8080"
+api_key: "change-me"
+run_seconds: 0
+log_interval_seconds: 5
+max_in_flight: 200
+
+sensors:
+  - sensor_id: temp-01
+    sensor_type: temperature
+    interval_ms: 20
+    unit: "°C"
+    lat: 49.8419
+    lon: 24.0315
+  - sensor_id: hum-01
+    sensor_type: humidity
+    interval_ms: 50
+    unit: "%"
+    lat: 49.8397
+    lon: 24.0297
+  - sensor_id: light-01
+    sensor_type: light
+    interval_ms: 100
+    unit: "lx"
+    lat: 49.8425
+    lon: 24.0322
+  - sensor_id: cam-01
+    sensor_type: camera
+    interval_ms: 15000
+    unit: "bytes"
+    lat: 49.8411
+    lon: 24.0309

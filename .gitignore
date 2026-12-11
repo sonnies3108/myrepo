@@ -1,0 +1,18 @@
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/terraform.tfvars
+terraform/*.auto.tfvars
+terraform/crash.log
+# збірка Lambda
+build/
+# секрети і локальні конфіги
+emulator/config.yaml
+*.pem
+.env
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
