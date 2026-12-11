@@ -1,10 +1,10 @@
-# Лабораторна робота 3 — обробка даних IoT-сенсорів serverless-технологіями (AWS)
+﻿# Лабораторна робота 3 — обробка даних IoT-сенсорів serverless-технологіями (AWS)
 
 Конвеєр: **емулятор датчиків → API Gateway → Lambda `ingest` → SQS → Lambda `processor` → PostgreSQL (RDS) + DynamoDB →
 Lambda `history` → `GET /sensors/{id}/history`**. Камера передає знімки напряму в S3 за підписаним URL.
 Уся інфраструктура описана в Terraform. Схема й обґрунтування — у [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
-**Публічна адреса приймача:** `https://<api-id>.execute-api.<region>.amazonaws.com` — вставте значення з
+**Публічна адреса приймача:** `https://ms0ostm386.execute-api.eu-north-1.amazonaws.com` — вставте значення з
 `terraform output api_url` після розгортання (`POST /ingest`, `POST /upload-url`, `GET /sensors/{id}/history`, `GET /stats`).
 
 ## Що реалізовано
